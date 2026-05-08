@@ -23,8 +23,9 @@ const labels: Record<string, string> = {
   restricted: "Zona restringida"
 };
 
-export function MediaVisual({ id, className }: { id: string; className?: string }) {
+export function MediaVisual({ id, className, showLabel = true }: { id: string; className?: string; showLabel?: boolean }) {
   const isPublicImage = id.startsWith("/");
+  const isAnimatedGif = id.toLowerCase().endsWith(".gif");
 
   return (
     <div className={cn("alien-media relative min-h-56 overflow-hidden rounded-sm border border-white/10", className)}>
@@ -35,6 +36,7 @@ export function MediaVisual({ id, className }: { id: string; className?: string 
           fill
           sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
           className="object-cover"
+          unoptimized={isAnimatedGif}
         />
       ) : (
         <>
@@ -45,10 +47,12 @@ export function MediaVisual({ id, className }: { id: string; className?: string 
       )}
       <div className="absolute inset-0 bg-gradient-to-t from-void via-void/35 to-transparent" />
       <div className="absolute inset-0 bg-grid-scan bg-[size:34px_34px] opacity-25" />
-      <div className="absolute inset-x-5 bottom-5">
-        <p className="font-display text-xs uppercase tracking-[0.3em] text-toxic/80">Archivo visual</p>
-        <p className="mt-2 font-display text-xl font-bold uppercase tracking-[0.12em] text-white">{labels[id] ?? (isPublicImage ? id.split("/").pop()?.replace(/\.[^/.]+$/, "") : id)}</p>
-      </div>
+      {showLabel ? (
+        <div className="absolute inset-x-5 bottom-5">
+          <p className="font-display text-xs uppercase tracking-[0.3em] text-toxic/80">Archivo visual</p>
+          <p className="mt-2 font-display text-xl font-bold uppercase tracking-[0.12em] text-white">{labels[id] ?? (isPublicImage ? id.split("/").pop()?.replace(/\.[^/.]+$/, "") : id)}</p>
+        </div>
+      ) : null}
     </div>
   );
 }

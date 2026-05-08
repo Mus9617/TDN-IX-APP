@@ -5,6 +5,7 @@ export const navItems = [
   { label: "Noticias", href: "/noticias" },
   { label: "Tienda", href: "/tienda" },
   { label: "Guias", href: "/guias" },
+  { label: "Galeria", href: "/galeria" },
   { label: "Roles", href: "/roles" },
   { label: "Estado", href: "/estado" }
 ];
@@ -414,6 +415,94 @@ export const roles = [
     rates: ["Con armero presente: obtendras un 20% del precio de compra al vender tus armas", "Sin armero presente: venta por maquina expendedora al 10%", "Sin armero presente: compras un 20% mas caras"],
     accent: "alert"
   }
+];
+
+export const staff = [
+  {
+    name: "Bola8ttv",
+    role: "Founder y creador",
+    image: "/galeria/red.gif",
+    tag: "El que apreta el boton rojo"
+  },
+  {
+    name: "Zacarias Tajada",
+    role: "Administrador",
+    image: "/galeria/gato.gif",
+    tag: "Departamento de decisiones serias"
+  },
+  {
+    name: "Paco Rupto",
+    role: "Administrador",
+    image: "/galeria/susto.gif",
+    tag: "Control de danos y sustos"
+  },
+  {
+    name: "Zavel",
+    role: "Administrador",
+    image: "/galeria/radar.gif",
+    tag: "Radar de tickets raros"
+  },
+  {
+    name: "Foundead ESP",
+    role: "Administrador",
+    image: "/galeria/noche.gif",
+    tag: "Protocolo nocturno"
+  },
+  {
+    name: "Ender",
+    role: "Administrador",
+    image: "/galeria/inspeccion.gif",
+    tag: "Modo inspeccion permanente"
+  },
+  {
+    name: "Naranjitor",
+    role: "Administrador",
+    image: "/galeria/caos.gif",
+    tag: "Orden, caos y cafe"
+  },
+  {
+    name: "fankz",
+    role: "Administrador",
+    image: "/galeria/frama.gif",
+    tag: "Unidad anti dramas"
+  },
+  {
+    name: "Rionshen",
+    role: "Soporte",
+    image: "/galeria/protector.gif",
+    tag: "Primer auxilio de tickets"
+  },
+  {
+    name: "Oricuber",
+    role: "Soporte",
+    image: "/galeria/pelea.gif",
+    tag: "Soporte de campo"
+  }
+];
+
+export const galleryClips = [
+  {
+    title: "Clip operativo 01",
+    description: "Archivo Medal de DayZ capturado por la comunidad de Tierra de Nadie.",
+    url: "https://medal.tv/games/dayz/clips/mDsSyicIb6FEEZ-Cc?invite=cr-MSxyZXIsNTM3MzY2NDk5"
+  },
+  {
+    title: "Clip operativo 02",
+    description: "Momento de servidor archivado para la galeria de la Temporada IX.",
+    url: "https://medal.tv/es/games/dayz/clips/mDqxcxdnqOOGqrwB2?invite=cr-MSxyR1gsNTM3MzY2NDk5&v=24"
+  },
+  {
+    title: "Clip operativo 03",
+    description: "Registro de accion y supervivencia en Banov.",
+    url: "https://medal.tv/es/games/dayz/clips/mD5aUpQLcSvvCRV4Q?invite=cr-MSxKdzEsNTM3MzY2NDk5&v=34"
+  }
+];
+
+export const galleryImages = [
+  { title: "Archivo DJ", image: "/galeria/dj.png" },
+  { title: "Patrulla Central", image: "/galeria/poli.png" },
+  { title: "Unidad de Campo", image: "/galeria/poli2.png" },
+  { title: "Control de Zona", image: "/galeria/poli3.png" }
 ];
 
 export const mapIntel = {
